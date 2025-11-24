@@ -1,0 +1,13 @@
+<p>App catalogo</p>
+
+<div class="container">
+  <app-product-form (productCreated)="addProduct($event)"></app-product-form>
+
+  <app-product-list [products]="products" (productDeleted)="deleteProduct($event)"></app-product-list>
+  
+  <p>Gestión</p>
+
+  <div>
+    <p>Total de Productos:{{ products.length }}</p>
+  </div>
+</div>
